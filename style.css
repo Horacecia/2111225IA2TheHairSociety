@@ -1,0 +1,269 @@
+
+/* reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* general website styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8fc;
+    color: #222222;
+    line-height: 1.6;
+}
+
+/* header styling */
+header {
+    background-color: #fadadd;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 3px solid #e75480;
+}
+/* Website logo */
+
+.logo {
+    width: 120px;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+/* website title */
+header h1 {
+    color: #c2185b;
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+/* website slogan */
+header p {
+    color: #444444;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+/* navigation bar */
+nav {
+    margin-top: 15px;
+}
+
+/* navigation links */
+nav a {
+    color: #222222;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+    padding: 8px 12px;
+    display: inline-block;
+}
+
+/* navigation hover effect */
+nav a:hover {
+    color: #c2185b;
+    text-decoration: underline;
+}
+
+/* section styling */
+section {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #f5b7c4;
+    border-radius: 12px;
+}
+
+/* main headings */
+h2 {
+    color: #c2185b;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* product headings */
+h3 {
+    color: #e75480;
+    margin: 12px 0;
+}
+
+/* paragraph styling */
+p {
+    margin-bottom: 10px;
+}
+
+/* product cards */
+section div {
+    background-color: #ffffff;
+    border: 1px solid #f5b7c4;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 18px;
+    text-align: center;
+    display: inline-block;
+    vertical-align: top;
+    width: 260px;
+    min-height: 460px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* product card hover effect */
+section div:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* product images */
+section div img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* buttons */
+button {
+    background-color: #e75480;
+    color: #ffffff;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px;
+}
+
+/* button hover effect */
+button:hover {
+    background-color: #c2185b;
+}
+
+/* links inside sections */
+section a {
+    color: #c2185b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* section link hover effect */
+section a:hover {
+    text-decoration: underline;
+}
+
+/* drop-down menus */
+select {
+    width: 90%;
+    padding: 9px;
+    margin-top: 8px;
+    border: 1px solid #e75480;
+    border-radius: 6px;
+    background-color: #fff8fc;
+}
+
+/* form labels */
+label {
+    font-weight: bold;
+    color: #444444;
+}
+
+/* input fields */
+input {
+    width: 100%;
+    max-width: 450px;
+    padding: 11px;
+    margin-top: 5px;
+    border: 1px solid #f5b7c4;
+    border-radius: 6px;
+}
+
+/* input and select focus effect */
+input:focus,
+select:focus {
+    outline: none;
+    border: 2px solid #e75480;
+}
+
+/* form styling */
+form {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* lists */
+ul {
+    list-style-position: inside;
+    text-align: center;
+}
+
+/* shopping bag table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+/* table cells */
+th,
+td {
+    border: 1px solid #f5b7c4;
+    padding: 12px;
+    text-align: center;
+}
+
+/* table headers */
+th {
+    background-color: #fadadd;
+    color: #c2185b;
+}
+
+/* footer styling */
+footer {
+    background-color: #fadadd;
+    color: #222222;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-top: 3px solid #e75480;
+}
+
+/* mobile responsive design */
+@media screen and (max-width: 700px) {
+
+    /* smaller website title */
+    header h1 {
+        font-size: 30px;
+    }
+
+    /* stack navigation links */
+    nav a {
+        display: block;
+        margin: 5px;
+    }
+
+    /* adjust sections */
+    section {
+        width: 95%;
+        padding: 15px;
+    }
+
+    /* display product cards in one column */
+    section div {
+        display: block;
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    /* Smaller Table Text */
+    table {
+        font-size: 13px;
+    }
+
+    /* smaller table cells */
+    th,
+    td {
+        padding: 7px;
+    }
+}
